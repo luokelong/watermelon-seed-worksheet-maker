@@ -1,0 +1,8 @@
+{
+  "name": "Watermelon Seed Worksheet Maker",
+  "description": "Customize activity modes, slice counts, numbers & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
